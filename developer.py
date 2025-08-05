@@ -119,11 +119,11 @@ class Developer:
 
         # Profile Image
         img_profile = Image.open(r"C:\Users\Vishwajeet Singh\Desktop\Face\images\my_pic.jpg")
-        img_profile = img_profile.resize((250, 250), Image.LANCZOS)
+        img_profile = img_profile.resize((240, 250), Image.LANCZOS)
         self.photoimg_profile = ImageTk.PhotoImage(img_profile)
 
         profile_lbl = Label(main_frame, image=self.photoimg_profile)
-        profile_lbl.place(x=5, y=20, width=250, height=250)
+        profile_lbl.place(x=5, y=20, width=240, height=250)
 
         # Developer Info
         dev_name = Label(main_frame, text="👩‍💻 Tripti Singh", font=("times new roman", 25, "bold"), fg="black", bg="white")
@@ -140,23 +140,23 @@ class Developer:
 
         # Clickable Links
         def open_github(event):
-            webbrowser.open_new("https://github.com/tripti123")
+            webbrowser.open_new("https://github.com/")
 
         def open_linkedin(event):
-            webbrowser.open_new("https://linkedin.com/in/tripti123")
+            webbrowser.open_new("https://www.linkedin.com/feed/")
 
         def open_email(event):
-            webbrowser.open_new("mailto:tripti.dev@gmail.com")
+            webbrowser.open_new("mailto:triptisinghh897@gmail.com")
 
-        github = Label(main_frame, text="GitHub: github.com/tripti123", font=("times new roman", 15, "underline"), fg="blue", bg="white", cursor="hand2")
+        github = Label(main_frame, text="GitHub: https://github.com/", font=("times new roman", 15, "underline"), fg="blue", bg="white", cursor="hand2")
         github.place(x=250, y=170)
         github.bind("<Button-1>", open_github)
 
-        linkedin = Label(main_frame, text="LinkedIn: linkedin.com/in/tripti123", font=("times new roman", 15, "underline"), fg="blue", bg="white", cursor="hand2")
+        linkedin = Label(main_frame, text="LinkedIn: https://www.linkedin.com/feed/", font=("times new roman", 15, "underline"), fg="blue", bg="white", cursor="hand2")
         linkedin.place(x=250, y=200)
         linkedin.bind("<Button-1>", open_linkedin)
 
-        email = Label(main_frame, text="Email: tripti.dev@gmail.com", font=("times new roman", 15, "underline"), fg="blue", bg="white", cursor="hand2")
+        email = Label(main_frame, text="Email: triptisinghh897@gmail.com", font=("times new roman", 15, "underline"), fg="blue", bg="white", cursor="hand2")
         email.place(x=250, y=230)
         email.bind("<Button-1>", open_email)
 
@@ -179,7 +179,7 @@ class Developer:
 
         main_button = Button(main_frame, text="Go to Main Page", command=self.open_main_page,
             font=("times new roman", 15, "bold"), bg="green", fg="white")
-        main_button.place(x=560, y=400, width=200, height=40)
+        main_button.place(x=500, y=400, width=200, height=40)
 
     def open_main_page(self):
         self.root.destroy()
